@@ -1,2 +1,9 @@
-# rp05-example-hackathon
-Worked example for the RP05 final project (scenario A: hackathon teams) - teaching reference
+# Hackathon Team Sign-up
+
+Write one sentence here that describes your product.
+
+How to use it:
+
+How to add a change:
+
+Team:
