@@ -28,12 +28,3 @@ team and for the club organiser who follows them up.
 3. Ask a teammate to review it. He approves it and merges it. Never merge
    your own pull request.
 
-## Team
-
-- Faisal Al-Harbi - Product Owner
-
-- Abdulrahman Al-Qahtani - Software Developer
-
-- Saud Al-Otaibi - QA Tester
-
-- Nawaf Al-Dossari - QA Engineer
